@@ -16,6 +16,7 @@ nasa-tracker/
     ├── nasa.py              — CLI entry point (Typer + Rich + Textual TUI)
     └── lib/
         ├── horizons.py      — JPL Horizons API client (spacecraft ephemeris)
+        ├── launchlibrary.py — Launch Library 2 client (Artemis missions, disk-cached)
         └── worldmap.py      — Natural Earth land mask, Unicode half-block renderer
 ```
 
